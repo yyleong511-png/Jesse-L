@@ -27,6 +27,18 @@
   // video, so films there go straight to their animated image.
   var inApp = /Instagram|FBAN|FBAV|FB_IAB|Line\/|musical_ly|TikTok|Bytedance/i.test(navigator.userAgent || '');
 
+  // About: the comp card film plays (muted, looping) while it is on screen
+  var compFilm = document.querySelector('.comp-film video');
+  if (compFilm && 'IntersectionObserver' in window) {
+    compFilm.muted = true;
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { var q = compFilm.play(); if (q && q.catch) q.catch(function () {}); }
+        else compFilm.pause();
+      });
+    }, { threshold: 0.25 }).observe(compFilm);
+  }
+
   // Instagram handles in credits become links (runs again after content.json
   // refills the text, since that replaces the element's contents)
   var linkHandles = function () {

@@ -50,7 +50,8 @@ Static site served by GitHub Pages (custom domain in `CNAME`). No build step.
 - Work photos are files in `images/work/<slug>-NN.jpg`, referenced with
   `loading="lazy"` so only what's on screen downloads (the page used to embed
   them as base64 and weighed 21MB). Add new photos the same way; never inline.
-  About/More/Home still embed a few images inline.
+  About/More/Home still embed a few images inline. About's Snap and comp card
+  set are files in `images/about/` (comp card film: `compcard-film.*`).
 - Keep photos at their original resolution (the owner wants them HD); never crop
   unless asked.
 - **No duplicates.** The owner may resend a photo already on the site. Before
