@@ -215,13 +215,13 @@
   "more": {
     "eyebrow": "N°04 / Beyond the Lens",
     "heading": "Also Working On",
-    "intro": "Beyond modelling, she is part of the team at Batique’ Space, and of its makeup and hair collective, KIRA Project.",
+    "intro": "Beyond modelling, she co-founded Batique’ Space and works within its makeup and hair collective, KIRA Project, alongside her own art practice.",
     "items": [
       {
         "idx": "01",
         "title": "Batique’ Space",
-        "role": "Model · Makeup Artist · Hair Stylist · Art Director · Social Media",
-        "text": "Part of the team at Batique’ Space, a local production house in Kuala Lumpur that turns homegrown Malaysian products into editorial: lookbooks, campaign films, social reels, product stills and behind-the-scenes, all from one shoot.",
+        "role": "Co-founder · Model · Makeup Artist · Hair Stylist · Art Director · Social Media",
+        "text": "Co-founder of Batique’ Space, a local production house in Kuala Lumpur that turns homegrown Malaysian products into editorial: lookbooks, campaign films, social reels, product stills and behind-the-scenes, all from one shoot.",
         "link1Label": "Visit Batique’ Space →",
         "link1Href": "https://yyleong511-png.github.io/batique-space/"
       },
@@ -234,6 +234,16 @@
         "link1Href": "https://yyleong511-png.github.io/batique-space/kira.html",
         "link2Label": "Instagram →",
         "link2Href": "https://www.instagram.com/kiraproject__"
+      },
+      {
+        "idx": "03",
+        "title": "Art Practice",
+        "text": "Studied Fine Art at Dasein Academy, with a working knowledge of art history and formal art systems. Keeps an ongoing personal practice alongside client work, spanning photography, performance and live art.",
+        "link1Label": "Instagram →",
+        "link1Href": "https://www.instagram.com/__jclcore",
+        "link2Label": "",
+        "link2Href": "",
+        "text2": "As a Malaysian, she hopes to see the arts flourish right here at home, in both creative practice and arts education. She would love to see national policies that channel more funding into the fine arts, and is always keen to take part in programmes that help grow Malaysia's creative economy."
       }
     ]
   },

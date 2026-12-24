@@ -550,6 +550,11 @@ em{font-style:italic;}
   background:var(--bg) center 35% / cover no-repeat;
   opacity:.34;
 }
+/* KIRA star: sits in the empty space between the title and the text, never under the words */
+.more-item.has-star{isolation:isolate;}
+.has-star .more-main{position:relative;}
+.more-star{position:absolute; z-index:-1; top:50%; transform:translateY(-50%); right:calc(clamp(24px,4vw,70px) * -1 + 6px);
+  height:clamp(110px,12vw,200px); aspect-ratio:537/700; background:var(--star) center / contain no-repeat; opacity:.42; pointer-events:none;}
 .more-item.has-bg.bg-logo::before{background-size:auto 110%; background-position:60% center; opacity:.42;}
 .more-role{margin-top:14px; color:var(--ink-2); line-height:1.8;}
 .more-body p{color:var(--ink-2); max-width:56ch; font-size:15.5px; line-height:1.8;}
@@ -605,6 +610,7 @@ em{font-style:italic;}
 }
 
 @media (max-width:860px){
+  .more-star{top:-18px; transform:none; right:0; height:64px;}
   :root{--header-h:64px;}
   .page-head{grid-template-columns:1fr;}
   .page-intro{justify-self:start;}
