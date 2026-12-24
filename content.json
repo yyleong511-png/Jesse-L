@@ -214,45 +214,26 @@
   },
   "more": {
     "eyebrow": "N°04 / Beyond the Lens",
-    "heading": "Also Working On",
-    "intro": "Modelling is one thread — the rest of the practice runs alongside it.",
+    "heading": "Also Working On",
+    "intro": "Beyond modelling, she is part of the team at Batique’ Space, and of its makeup and hair collective, KIRA Project.",
     "items": [
       {
+        "idx": "01",
+        "title": "Batique’ Space",
+        "role": "Model · Makeup Artist · Hair Stylist · Art Director · Social Media",
+        "text": "Part of the team at Batique’ Space, a local production house in Kuala Lumpur that turns homegrown Malaysian products into editorial: lookbooks, campaign films, social reels, product stills and behind-the-scenes, all from one shoot.",
+        "link1Label": "Visit Batique’ Space →",
+        "link1Href": "https://yyleong511-png.github.io/batique-space/"
+      },
+      {
         "idx": "02",
-        "title": "Makeup Enthusiasm",
-        "text": "Self-taught in makeup artistry. First picked up makeup at 15 through cosplay, and everything since has been built through hands-on practice — trial and error, tutorials, and knowledge traded back and forth with other makeup artists along the way. Currently developing Kira Project, an upcoming bespoke makeover concept in the spirit of a fine portrait studio — part styled photography, part full-look transformation, offered as a paid service.",
-        "link1Label": "View Kira Project on Instagram →",
-        "link1Href": "https://www.instagram.com/kiraproject__?igsi=MXZpZHIyd3g4cTlpdA==",
-        "link2Label": "",
-        "link2Href": ""
-      },
-      {
-        "idx": "03",
-        "title": "Talent Scouting",
-        "text": "Handles talent scouting for Elena Blair, sourcing models, makeup artists, producers and stylists for the team. Currently wears several of those hats herself within it — model, makeup artist, stylist, photographer, and social media manager.",
-        "link1Label": "Instagram →",
-        "link1Href": "https://www.instagram.com/elenablair.official",
-        "link2Label": "",
-        "link2Href": ""
-      },
-      {
-        "idx": "04",
-        "title": "Art Practice",
-        "text": "Studied Fine Art at Dasein Academy, with a working knowledge of art history and formal art systems. Keeps an ongoing personal practice alongside client work, spanning photography, performance and live art.",
-        "link1Label": "Instagram →",
-        "link1Href": "https://www.instagram.com/__jclcore",
-        "link2Label": "",
-        "link2Href": "",
-        "text2": "As a Malaysian, she hopes to see the arts flourish right here at home, in both creative practice and arts education. She would love to see national policies that channel more funding into the fine arts, and is always keen to take part in programmes that help grow Malaysia's creative economy."
-      },
-      {
-        "idx": "05",
-        "title": "Social Media",
-        "text": "Currently building out the personal page of a Rubik's-cube enthusiast from the ground up, shaping the account's content and voice across a run of experimental, fast-cut edits that push past the usual social-media format — visible across both the Instagram page and its TikTok companion.",
-        "link1Label": "Instagram →",
-        "link1Href": "https://www.instagram.com/cublism22",
-        "link2Label": "TikTok →",
-        "link2Href": "https://www.tiktok.com/@cublism22"
+        "title": "KIRA Project",
+        "role": "Batique’ × KIRA Project · Makeup & Hair",
+        "text": "An ongoing team of makeup artists and hairstylists, focused on creative, runway and editorial looks: bold, unconventional makeup made for the stage, the catwalk and the magazine page. KIRA was formed to raise the standard of makeup artistry in Malaysia, and to bring a new generation together to create, learn and grow.",
+        "link1Label": "About KIRA Project →",
+        "link1Href": "https://yyleong511-png.github.io/batique-space/kira.html",
+        "link2Label": "Instagram →",
+        "link2Href": "https://www.instagram.com/kiraproject__"
       }
     ]
   },

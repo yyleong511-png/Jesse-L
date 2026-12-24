@@ -551,6 +551,7 @@ em{font-style:italic;}
   opacity:.34;
 }
 .more-item.has-bg.bg-logo::before{background-size:auto 110%; background-position:60% center; opacity:.42;}
+.more-role{margin-top:14px; color:var(--ink-2); line-height:1.8;}
 .more-body p{color:var(--ink-2); max-width:56ch; font-size:15.5px; line-height:1.8;}
 .more-links{display:flex; flex-wrap:wrap; gap:10px 28px; margin-top:22px;}
 .text-link{
