@@ -265,15 +265,8 @@ em{font-style:italic;}
    ABOUT
    ========================================================================== */
 .about-grid{max-width:880px;}
-/* the J of "Jesse": a photo collage cut to a J-shaped mask (about-j-mask.png) */
-.drop-j{position:relative; float:left; font-size:8em; height:.84em; aspect-ratio:1020/1444; margin:.1em .2em .06em .04em;
-  filter:drop-shadow(0 0 .025em rgba(92,150,235,.75)) drop-shadow(0 0 .09em rgba(92,150,235,.45));}
-.drop-j::before{content:""; position:absolute; inset:0;
-  background:url("about-j.jpg") center / cover no-repeat;
-  -webkit-mask:url("about-j-mask.png") center / 100% 100% no-repeat;
-  mask:url("about-j-mask.png") center / 100% 100% no-repeat;}
-/* the letter stays in the text for screen readers and copy/paste, but is not drawn */
-.drop-j-letter{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;}
+/* the J of "Jesse": a plain serif drop cap, three lines tall */
+.drop-cap{float:left; font-family:var(--serif); font-size:3.6em; line-height:.78; margin:.08em .08em 0 -.02em; color:var(--ink);}
 .about-lead{
   font-family:var(--serif);
   font-size:clamp(26px,2.9vw,42px);
@@ -609,7 +602,6 @@ em{font-style:italic;}
   .motion-end-caption{font-size:19px; bottom:10px;}
   .plate-credit{display:block; margin:4px 0 0;}
   .plate-credit::before{content:none;}
-  .drop-j{font-size:6.6em; margin:.1em .16em .04em .02em;}
   /* phone: back of the card shows only its top quarter, fading out */
   .cover-track{--peek:30vw;}
   .cover{align-items:start; align-content:start;}

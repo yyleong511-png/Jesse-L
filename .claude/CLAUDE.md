@@ -80,5 +80,7 @@ Static site served by GitHub Pages (custom domain in `CNAME`). No build step.
 
 ## Publishing
 
-- Build changes on a branch, send screenshots, and merge to `main` only after
-  the owner says to go live (`main` is the live site).
+- The owner asked (2026-12-31) for every finished change to go live straight
+  away: build it on a branch, check it with screenshots, merge to `main` and
+  push (`main` is the live site), then send the screenshots. No need to wait
+  for "上线".
